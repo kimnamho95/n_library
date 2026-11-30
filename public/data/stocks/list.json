@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-23T01:23:35.958108+00:00",
-  "count": 2766,
+  "updated_at": "2026-11-30T02:25:45.597085+00:00",
+  "count": 2774,
   "items": [
     {
       "ticker": "060310",
@@ -2403,11 +2403,6 @@
       "market": "KOSDAQ"
     },
     {
-      "ticker": "205500",
-      "name": "넥써쓰",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "217270",
       "name": "넵튠",
       "market": "KOSDAQ"
@@ -2826,6 +2821,11 @@
       "ticker": "0030R0",
       "name": "대신밸류리츠",
       "market": "KOSPI"
+    },
+    {
+      "ticker": "020180",
+      "name": "대신정보통신",
+      "market": "KOSDAQ"
     },
     {
       "ticker": "003540",
@@ -5143,11 +5143,6 @@
       "market": "KOSPI"
     },
     {
-      "ticker": "223310",
-      "name": "사토시홀딩스",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "452430",
       "name": "사피엔반도체",
       "market": "KOSDAQ"
@@ -6523,11 +6518,6 @@
       "market": "KOSPI"
     },
     {
-      "ticker": "474930",
-      "name": "신한제13호스팩",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "487360",
       "name": "신한제14호스팩",
       "market": "KOSDAQ"
@@ -6885,6 +6875,11 @@
     {
       "ticker": "074430",
       "name": "아미노로직스",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "092040",
+      "name": "아미코젠",
       "market": "KOSDAQ"
     },
     {
@@ -8258,6 +8253,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "498150",
+      "name": "엠비디",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "097520",
       "name": "엠씨넥스",
       "market": "KOSPI"
@@ -8593,6 +8593,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "309930",
+      "name": "온길 넥스트",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "476060",
       "name": "온코닉테라퓨틱스",
       "market": "KOSDAQ"
@@ -8890,6 +8895,11 @@
     {
       "ticker": "396470",
       "name": "워트",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "205500",
+      "name": "원",
       "market": "KOSDAQ"
     },
     {
@@ -9338,6 +9348,11 @@
       "market": "KOSPI"
     },
     {
+      "ticker": "0175C0",
+      "name": "유캐스트",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "179900",
       "name": "유티아이",
       "market": "KOSDAQ"
@@ -9613,6 +9628,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "123570",
+      "name": "이엠넷",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "083470",
       "name": "이엠앤아이",
       "market": "KOSDAQ"
@@ -9710,6 +9730,11 @@
     {
       "ticker": "041830",
       "name": "인바디",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "352940",
+      "name": "인바이오",
       "market": "KOSDAQ"
     },
     {
@@ -10333,11 +10358,6 @@
       "market": "KOSDAQ"
     },
     {
-      "ticker": "309930",
-      "name": "조이웍스앤코",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "018470",
       "name": "조일알미늄",
       "market": "KOSPI"
@@ -10470,6 +10490,11 @@
     {
       "ticker": "382480",
       "name": "지아이텍",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "382800",
+      "name": "지앤비에스 에코",
       "market": "KOSDAQ"
     },
     {
@@ -10765,6 +10790,11 @@
     {
       "ticker": "451760",
       "name": "컨텍",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "900310",
+      "name": "컬러레이",
       "market": "KOSDAQ"
     },
     {
@@ -12428,6 +12458,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "002230",
+      "name": "피에스텍",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "043370",
       "name": "피에이치에이",
       "market": "KOSDAQ"
@@ -12840,6 +12875,11 @@
     {
       "ticker": "062970",
       "name": "한국첨단소재",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "223310",
+      "name": "한국첨단솔루션",
       "market": "KOSDAQ"
     },
     {
