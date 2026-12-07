@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T02:25:45.597085+00:00",
-  "count": 2774,
+  "updated_at": "2026-12-07T02:14:45.719980+00:00",
+  "count": 2772,
   "items": [
     {
       "ticker": "060310",
@@ -6448,6 +6448,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "0231Y0",
+      "name": "신영스팩12호",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "005800",
       "name": "신영와코루",
       "market": "KOSPI"
@@ -11248,11 +11253,6 @@
       "market": "KOSPI"
     },
     {
-      "ticker": "056360",
-      "name": "코위버",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "282880",
       "name": "코윈로보틱스",
       "market": "KOSDAQ"
@@ -12543,11 +12543,6 @@
       "market": "KOSDAQ"
     },
     {
-      "ticker": "475250",
-      "name": "하나33호스팩",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "484130",
       "name": "하나34호스팩",
       "market": "KOSDAQ"
@@ -13386,11 +13381,6 @@
       "ticker": "195870",
       "name": "해성디에스",
       "market": "KOSPI"
-    },
-    {
-      "ticker": "034810",
-      "name": "해성산업",
-      "market": "KOSDAQ"
     },
     {
       "ticker": "03481K",
