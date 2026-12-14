@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T02:14:45.719980+00:00",
-  "count": 2772,
+  "updated_at": "2026-12-14T09:19:54.796714+00:00",
+  "count": 2773,
   "items": [
     {
       "ticker": "060310",
@@ -3328,11 +3328,6 @@
       "market": "KOSPI"
     },
     {
-      "ticker": "001527",
-      "name": "동양2우B",
-      "market": "KOSPI"
-    },
-    {
       "ticker": "084670",
       "name": "동양고속",
       "market": "KOSPI"
@@ -4215,11 +4210,6 @@
     {
       "ticker": "014100",
       "name": "메디앙스",
-      "market": "KOSDAQ"
-    },
-    {
-      "ticker": "054180",
-      "name": "메디콕스",
       "market": "KOSDAQ"
     },
     {
@@ -7613,11 +7603,6 @@
       "market": "KOSDAQ"
     },
     {
-      "ticker": "473000",
-      "name": "에스케이증권제12호스팩",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "473950",
       "name": "에스케이증권제13호스팩",
       "market": "KOSDAQ"
@@ -8160,6 +8145,11 @@
     {
       "ticker": "134580",
       "name": "엔키AX",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "0091L0",
+      "name": "엔키화이트햇",
       "market": "KOSDAQ"
     },
     {
@@ -8818,6 +8808,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "0227D0",
+      "name": "우리투자제1호스팩",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "101170",
       "name": "우림피티에스",
       "market": "KOSDAQ"
@@ -8935,6 +8930,11 @@
     {
       "ticker": "104830",
       "name": "원익머트리얼즈",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "263700",
+      "name": "원익에이치앤엑스",
       "market": "KOSDAQ"
     },
     {
@@ -9255,11 +9255,6 @@
     {
       "ticker": "049520",
       "name": "유아이엘",
-      "market": "KOSDAQ"
-    },
-    {
-      "ticker": "474490",
-      "name": "유안타제16호스팩",
       "market": "KOSDAQ"
     },
     {
@@ -10423,6 +10418,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "054180",
+      "name": "중앙오션",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "051980",
       "name": "중앙첨단소재",
       "market": "KOSDAQ"
@@ -10825,11 +10825,6 @@
     {
       "ticker": "079190",
       "name": "케스피온",
-      "market": "KOSDAQ"
-    },
-    {
-      "ticker": "263700",
-      "name": "케어랩스",
       "market": "KOSDAQ"
     },
     {
@@ -11251,6 +11246,11 @@
       "ticker": "021240",
       "name": "코웨이",
       "market": "KOSPI"
+    },
+    {
+      "ticker": "056360",
+      "name": "코위버",
+      "market": "KOSDAQ"
     },
     {
       "ticker": "282880",
@@ -13381,6 +13381,11 @@
       "ticker": "195870",
       "name": "해성디에스",
       "market": "KOSPI"
+    },
+    {
+      "ticker": "034810",
+      "name": "해성산업",
+      "market": "KOSDAQ"
     },
     {
       "ticker": "03481K",
