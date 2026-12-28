@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T00:10:34.814633+00:00",
-  "count": 2766,
+  "updated_at": "2026-12-28T00:33:35.692676+00:00",
+  "count": 2774,
   "items": [
     {
       "ticker": "060310",
@@ -1978,11 +1978,6 @@
       "market": "KOSPI"
     },
     {
-      "ticker": "900070",
-      "name": "글로벌에스엠",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "486510",
       "name": "글로벌테크놀로지",
       "market": "KOSDAQ"
@@ -2078,6 +2073,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "282620",
+      "name": "기도산업",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "035460",
       "name": "기산텔레콤",
       "market": "KOSDAQ"
@@ -2125,11 +2125,6 @@
     {
       "ticker": "121600",
       "name": "나노신소재",
-      "market": "KOSDAQ"
-    },
-    {
-      "ticker": "286750",
-      "name": "나노실리칸첨단소재",
       "market": "KOSDAQ"
     },
     {
@@ -3163,6 +3158,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "273940",
+      "name": "데스틴파워",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "373160",
       "name": "데이원컴퍼니",
       "market": "KOSDAQ"
@@ -3890,6 +3890,11 @@
     {
       "ticker": "108490",
       "name": "로보티즈",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "900260",
+      "name": "로스웰",
       "market": "KOSDAQ"
     },
     {
@@ -4955,6 +4960,11 @@
     {
       "ticker": "413640",
       "name": "비아이매트릭스",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "141000",
+      "name": "비아트론",
       "market": "KOSDAQ"
     },
     {
@@ -6075,6 +6085,11 @@
     {
       "ticker": "032680",
       "name": "소프트센",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "258790",
+      "name": "소프트캠프",
       "market": "KOSDAQ"
     },
     {
@@ -8008,6 +8023,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "373200",
+      "name": "엑스플러스",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "069920",
       "name": "엑시온그룹",
       "market": "KOSDAQ"
@@ -8210,6 +8230,11 @@
     {
       "ticker": "226590",
       "name": "엠디바이스",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "0159M0",
+      "name": "엠디에스코리아",
       "market": "KOSDAQ"
     },
     {
@@ -8503,18 +8528,13 @@
       "market": "KOSDAQ"
     },
     {
-      "ticker": "226400",
-      "name": "오스테오닉",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "031510",
       "name": "오스템",
       "market": "KOSDAQ"
     },
     {
       "ticker": "342870",
-      "name": "오아",
+      "name": "오아투엑스",
       "market": "KOSDAQ"
     },
     {
@@ -8720,6 +8740,11 @@
     {
       "ticker": "079000",
       "name": "와토스코리아",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "114630",
+      "name": "우노머티리얼즈",
       "market": "KOSDAQ"
     },
     {
@@ -10088,6 +10113,11 @@
       "market": "KOSDAQ"
     },
     {
+      "ticker": "0158J0",
+      "name": "제논",
+      "market": "KOSDAQ"
+    },
+    {
       "ticker": "225220",
       "name": "제놀루션",
       "market": "KOSDAQ"
@@ -10795,6 +10825,11 @@
     {
       "ticker": "063080",
       "name": "컴투스홀딩스",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "307930",
+      "name": "컴퍼니케이",
       "market": "KOSDAQ"
     },
     {
@@ -12213,11 +12248,6 @@
       "market": "KOSDAQ"
     },
     {
-      "ticker": "114630",
-      "name": "폴라리스우노",
-      "market": "KOSDAQ"
-    },
-    {
       "ticker": "487580",
       "name": "폴레드",
       "market": "KOSDAQ"
@@ -12225,6 +12255,11 @@
     {
       "ticker": "290720",
       "name": "푸드나무",
+      "market": "KOSDAQ"
+    },
+    {
+      "ticker": "005670",
+      "name": "푸드웰",
       "market": "KOSDAQ"
     },
     {
@@ -13421,6 +13456,11 @@
       "ticker": "170030",
       "name": "현대공업",
       "market": "KOSDAQ"
+    },
+    {
+      "ticker": "453340",
+      "name": "현대그린푸드",
+      "market": "KOSPI"
     },
     {
       "ticker": "086280",
